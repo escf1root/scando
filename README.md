@@ -13,7 +13,7 @@
 
 ---
 
-# Scando v3 — Parallel Subdomain Enumeration Engine
+# Scando v3 Parallel Subdomain Enumeration Engine
 
 Scando v3 is a **high-performance, native Go-based parallel subdomain enumeration engine**. Built for speed, efficiency, and reliability, it executes **12 concurrent enumeration sources** using Go goroutines with zero external script overhead.
 
